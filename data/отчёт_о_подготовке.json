@@ -1,0 +1,30 @@
+{
+  "kaggle_rows": 117524,
+  "matched_permits": 5817,
+  "duplicate_permits": 0,
+  "missing_cost": 0,
+  "at_most_one_dollar": 1,
+  "missing_coordinates": 56,
+  "ready_permits": 5760,
+  "garage_mentions": 3099,
+  "min_median_max_usd": [
+    4954.0,
+    301009.5,
+    6496665.0
+  ],
+  "by_year": {
+    "2005": 213,
+    "2006": 674,
+    "2007": 516,
+    "2008": 279,
+    "2009": 136,
+    "2010": 209,
+    "2011": 270,
+    "2012": 500,
+    "2013": 677,
+    "2014": 659,
+    "2015": 659,
+    "2016": 557,
+    "2017": 411
+  }
+}
