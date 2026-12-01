@@ -1,0 +1,61 @@
+{
+  "rows": {
+    "train": 3908,
+    "fit_after_outliers": 3882,
+    "validation": 907,
+    "test": 945
+  },
+  "cells": 262,
+  "training_outliers_removed": 26,
+  "training_upper_limit_usd": 873295.0,
+  "selected_by_validation": "MLP",
+  "errors": {
+    "MLP": {
+      "settings": {
+        "neurons": 16
+      },
+      "validation": {
+        "MAE": 82207.06279227657,
+        "RMSE": 102766.47047596131
+      },
+      "test": {
+        "MAE": 85932.3554474102,
+        "RMSE": 117561.79531915336
+      }
+    },
+    "RBF": {
+      "settings": {
+        "neurons": 12,
+        "width_factor": 0.4
+      },
+      "validation": {
+        "MAE": 82298.74234444476,
+        "RMSE": 102893.88930139842
+      },
+      "test": {
+        "MAE": 85688.79211720944,
+        "RMSE": 117370.08788723382
+      }
+    },
+    "baseline": {
+      "median_usd": 300650.5,
+      "validation": {
+        "MAE": 91654.19018743109,
+        "RMSE": 113781.5414713824
+      },
+      "test": {
+        "MAE": 96876.11904761905,
+        "RMSE": 127939.37433997389
+      }
+    }
+  },
+  "frozen_location": [
+    47.67,
+    -122.38
+  ],
+  "exploratory_cost_quartiles": [
+    226600.0,
+    301009.5,
+    390940.0
+  ]
+}
